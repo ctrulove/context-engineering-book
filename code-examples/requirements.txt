@@ -1,0 +1,23 @@
+# Context Engineering: Building Reliable AI Systems
+# Code examples dependencies
+#
+# Most code files (chapters 1-5, 9-14) use the standard library only.
+# These dependencies are needed for chapters 6, 7, and 8.
+# All are optional — files run without them using mock implementations.
+
+# --- LLM API ---
+anthropic>=0.40.0          # Chapters 6, 7, 8 — Claude API client
+
+# --- Embeddings & Vector Search ---
+sentence-transformers>=3.0 # Chapters 6, 7 — embedding generation (e.g., all-MiniLM-L6-v2)
+chromadb>=0.5.0            # Chapters 6, 7 — vector database
+scikit-learn>=1.5          # Chapter 6 — cosine_similarity for debugging
+
+# --- Retrieval ---
+rank-bm25>=0.2.2           # Chapter 6 — BM25 keyword search for hybrid retrieval
+
+# --- Compression ---
+llmlingua>=0.2             # Chapter 7 — LLM-based context compression (optional)
+
+# --- Tool Frameworks ---
+mcp>=1.0                   # Chapter 8 — Model Context Protocol server SDK

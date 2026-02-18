@@ -1,0 +1,23 @@
+# Core dependencies
+anthropic>=0.40.0
+
+# Optional but recommended
+python-dotenv>=1.0.0
+
+# Development dependencies (uncomment as needed in later chapters)
+# pytest>=8.0.0           # Chapter 3: Testing
+# pytest-asyncio>=0.23.0  # Chapter 3: Async testing
+# rich>=13.0.0            # Chapter 3: Better logging output
+
+# RAG dependencies (Chapter 6)
+# chromadb>=0.4.0
+# sentence-transformers>=2.2.0
+
+# Memory dependencies (Chapter 9)
+# psycopg2-binary>=2.9.0
+# pgvector>=0.2.0
+
+# Production dependencies (Chapter 11)
+# fastapi>=0.110.0
+# uvicorn>=0.27.0
+# prometheus-client>=0.19.0
