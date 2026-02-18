@@ -20,12 +20,22 @@ Configuration example:
 """
 
 from pathlib import Path
-from mcp.server import Server
-from mcp.types import Tool, TextContent
 import asyncio
 import fnmatch
 import os
 import re
+import sys
+
+try:
+    from mcp.server import Server
+    from mcp.types import Tool, TextContent
+except ImportError:
+    print("Error: The 'mcp' package is required to run this MCP server.")
+    print("Install with: pip install mcp")
+    print("\nThis file is an MCP server — it's meant to be run as a persistent process")
+    print("by an MCP-compatible client (Claude Code, Cursor, VS Code, etc.),")
+    print("not as a standalone script like the other chapter examples.")
+    sys.exit(1)
 
 # Initialize the MCP server with a descriptive name
 server = Server("codebase-context")
